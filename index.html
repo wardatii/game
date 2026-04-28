@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Gaming Portfolio — Level up your impression. A cyberpunk-themed gamer portfolio showcasing skills, projects, and achievements.">
+    <title>PLAYER_ONE — Gamer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Global Video Background -->
+    <video autoplay loop muted playsinline class="global-video-bg">
+        <source src="video2.mp4" type="video/mp4">
+    </video>
+    <div class="global-overlay-bg"></div>
+
+    <!-- Scanline Overlay -->
+    <div class="scanline-overlay"></div>
+
+    <!-- Particle Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Custom Cursor Glow -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="mainNav">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">PLAYER<span class="logo-highlight">_ONE</span></span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="nav-link active" data-text="HOME">HOME</a></li>
+                <li><a href="#about" class="nav-link" data-text="ABOUT">ABOUT</a></li>
+                <li><a href="#skills" class="nav-link" data-text="SKILLS">SKILLS</a></li>
+                <li><a href="#projects" class="nav-link" data-text="PROJECTS">PROJECTS</a></li>
+                <li><a href="#achievements" class="nav-link" data-text="ACHIEVEMENTS">ACHIEVEMENTS</a></li>
+                <li><a href="#contact" class="nav-link" data-text="CONTACT">CONTACT</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="floating-objects">
+            <div class="float-obj obj-1"></div>
+            <div class="float-obj obj-2"></div>
+            <div class="float-obj obj-3"></div>
+        </div>
+        <div class="hero-grid-bg"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                <span class="badge-text">ONLINE — READY TO PLAY</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">I AM A</span>
+                <span class="title-line title-highlight">GAME DEVELOPER</span>
+                <span class="title-line title-sub">&amp; DIGITAL CREATOR</span>
+            </h1>
+            <p class="hero-description">
+                Crafting immersive digital worlds and interactive experiences, pixel by pixel.
+            </p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary" id="viewProjectsBtn">
+                    <span class="btn-icon">▶</span>
+                    <span>VIEW PROJECTS</span>
+                    <span class="btn-shine"></span>
+                </a>
+                <a href="#contact" class="btn btn-secondary" id="contactBtn">
+                    <span class="btn-icon">✉</span>
+                    <span>CONTACT ME</span>
+                </a>
+            </div>
+
+        </div>
+
+
+
+        <div class="scroll-indicator">
+            <div class="mouse-icon">
+                <div class="wheel"></div>
+            </div>
+            <span class="scroll-text">SCROLL DOWN</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">// PLAYER INFO</span>
+                <h2 class="section-title">ABOUT <span class="text-highlight">ME</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-card about-avatar-card">
+                    <div class="avatar-frame">
+                        <div class="avatar-placeholder">
+                            <div class="avatar-icon">
+                                <svg viewBox="0 0 100 100" width="120" height="120">
+                                    <circle cx="50" cy="35" r="18" fill="none" stroke="var(--neon-cyan)"
+                                        stroke-width="2" />
+                                    <path d="M20,85 Q20,60 50,55 Q80,60 80,85" fill="none" stroke="var(--neon-cyan)"
+                                        stroke-width="2" />
+                                    <!-- Headset -->
+                                    <path d="M25,32 Q25,10 50,10 Q75,10 75,32" fill="none" stroke="var(--neon-purple)"
+                                        stroke-width="2" />
+                                    <rect x="20" y="28" width="8" height="12" rx="3" fill="none"
+                                        stroke="var(--neon-purple)" stroke-width="1.5" />
+                                    <rect x="72" y="28" width="8" height="12" rx="3" fill="none"
+                                        stroke="var(--neon-purple)" stroke-width="1.5" />
+                                    <line x1="76" y1="40" x2="80" y2="52" stroke="var(--neon-purple)"
+                                        stroke-width="1.5" />
+                                    <circle cx="80" cy="54" r="3" fill="none" stroke="var(--neon-green)"
+                                        stroke-width="1" />
+                                </svg>
+                            </div>
+                            <div class="avatar-level">LVL 25</div>
+                        </div>
+                        <div class="avatar-frame-corner top-left"></div>
+                        <div class="avatar-frame-corner top-right"></div>
+                        <div class="avatar-frame-corner bottom-left"></div>
+                        <div class="avatar-frame-corner bottom-right"></div>
+                    </div>
+                    <div class="player-tag">
+                        <span class="tag-name">PLAYER_ONE</span>
+                        <span class="tag-status online">● ONLINE</span>
+                    </div>
+                </div>
+                <div class="about-card about-info-card">
+                    <div class="info-header">
+                        <h3 class="info-title">CHARACTER PROFILE</h3>
+                        <span class="info-class">CLASS: DEVELOPER</span>
+                    </div>
+                    <p class="about-text">
+                        Hey there! I'm a passionate game developer and creative coder with 5+ years of experience
+                        building immersive digital experiences. From indie games to interactive web experiences,
+                        I love turning imaginative concepts into playable realities.
+                    </p>
+                    <p class="about-text">
+                        My journey started with modding classic games, and now I create original titles using
+                        Unity, Unreal Engine, and custom engines. When I'm not coding, you'll find me
+                        exploring new game mechanics or competing in online tournaments.
+                    </p>
+                    <div class="about-attributes">
+                        <div class="attribute">
+                            <span class="attr-label">CREATIVITY</span>
+                            <div class="attr-bar">
+                                <div class="attr-fill" data-width="95"></div>
+                            </div>
+                            <span class="attr-value">95</span>
+                        </div>
+                        <div class="attribute">
+                            <span class="attr-label">PROBLEM SOLVING</span>
+                            <div class="attr-bar">
+                                <div class="attr-fill" data-width="90"></div>
+                            </div>
+                            <span class="attr-value">90</span>
+                        </div>
+                        <div class="attribute">
+                            <span class="attr-label">TEAMWORK</span>
+                            <div class="attr-bar">
+                                <div class="attr-fill" data-width="88"></div>
+                            </div>
+                            <span class="attr-value">88</span>
+                        </div>
+                        <div class="attribute">
+                            <span class="attr-label">DEDICATION</span>
+                            <div class="attr-bar">
+                                <div class="attr-fill" data-width="97"></div>
+                            </div>
+                            <span class="attr-value">97</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">// SKILL TREE</span>
+                <h2 class="section-title">MY <span class="text-highlight">SKILLS</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot" style="border-color: var(--neon-cyan); box-shadow: 0 0 15px rgba(0,217,255,0.4);">
+                        <svg viewBox="0 0 60 60" width="30" height="30">
+                            <polygon points="30,5 55,20 55,45 30,55 5,45 5,20" fill="none" stroke="var(--neon-cyan)" stroke-width="2" />
+                            <text x="30" y="34" text-anchor="middle" fill="var(--neon-cyan)" font-size="12" font-family="Orbitron">U</text>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <h3 class="skill-name" style="color: var(--neon-cyan);">UNITY</h3>
+                        <div class="skill-level">
+                            <div class="level-bar"><div class="level-fill" data-width="92"></div></div>
+                            <span class="level-text">LVL 92</span>
+                        </div>
+                        <p class="skill-desc">2D/3D game development, physics, shaders</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal" style="transition-delay: 0.1s;">
+                    <div class="timeline-dot" style="border-color: var(--neon-purple); box-shadow: 0 0 15px rgba(144,0,255,0.4);">
+                        <svg viewBox="0 0 60 60" width="30" height="30">
+                            <polygon points="30,5 55,20 55,45 30,55 5,45 5,20" fill="none" stroke="var(--neon-purple)" stroke-width="2" />
+                            <text x="30" y="34" text-anchor="middle" fill="var(--neon-purple)" font-size="12" font-family="Orbitron">UE</text>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <h3 class="skill-name" style="color: var(--neon-purple);">UNREAL ENGINE</h3>
+                        <div class="skill-level">
+                            <div class="level-bar"><div class="level-fill" data-width="85"></div></div>
+                            <span class="level-text">LVL 85</span>
+                        </div>
+                        <p class="skill-desc">Blueprints, C++, landscapes, cinematics</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal" style="transition-delay: 0.2s;">
+                    <div class="timeline-dot" style="border-color: var(--neon-green); box-shadow: 0 0 15px rgba(0,255,166,0.4);">
+                        <svg viewBox="0 0 60 60" width="30" height="30">
+                            <polygon points="30,5 55,20 55,45 30,55 5,45 5,20" fill="none" stroke="var(--neon-green)" stroke-width="2" />
+                            <text x="30" y="34" text-anchor="middle" fill="var(--neon-green)" font-size="12" font-family="Orbitron">C#</text>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <h3 class="skill-name" style="color: var(--neon-green);">C# / C++</h3>
+                        <div class="skill-level">
+                            <div class="level-bar"><div class="level-fill" data-width="90"></div></div>
+                            <span class="level-text">LVL 90</span>
+                        </div>
+                        <p class="skill-desc">OOP, data structures, game logic</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal" style="transition-delay: 0.3s;">
+                    <div class="timeline-dot" style="border-color: var(--neon-red); box-shadow: 0 0 15px rgba(255,28,119,0.4);">
+                        <svg viewBox="0 0 60 60" width="30" height="30">
+                            <polygon points="30,5 55,20 55,45 30,55 5,45 5,20" fill="none" stroke="var(--neon-red)" stroke-width="2" />
+                            <text x="30" y="34" text-anchor="middle" fill="var(--neon-red)" font-size="10" font-family="Orbitron">WEB</text>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <h3 class="skill-name" style="color: var(--neon-red);">WEB DEV</h3>
+                        <div class="skill-level">
+                            <div class="level-bar"><div class="level-fill" data-width="88"></div></div>
+                            <span class="level-text">LVL 88</span>
+                        </div>
+                        <p class="skill-desc">HTML, CSS, JavaScript, React, Three.js</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal" style="transition-delay: 0.4s;">
+                    <div class="timeline-dot" style="border-color: var(--neon-yellow); box-shadow: 0 0 15px rgba(255,204,0,0.4);">
+                        <svg viewBox="0 0 60 60" width="30" height="30">
+                            <polygon points="30,5 55,20 55,45 30,55 5,45 5,20" fill="none" stroke="var(--neon-yellow)" stroke-width="2" />
+                            <text x="30" y="34" text-anchor="middle" fill="var(--neon-yellow)" font-size="10" font-family="Orbitron">3D</text>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <h3 class="skill-name" style="color: var(--neon-yellow);">3D MODELING</h3>
+                        <div class="skill-level">
+                            <div class="level-bar"><div class="level-fill" data-width="80"></div></div>
+                            <span class="level-text">LVL 80</span>
+                        </div>
+                        <p class="skill-desc">Blender, Maya, texturing, rigging</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal" style="transition-delay: 0.5s;">
+                    <div class="timeline-dot" style="border-color: var(--neon-blue); box-shadow: 0 0 15px rgba(28,90,255,0.4);">
+                        <svg viewBox="0 0 60 60" width="30" height="30">
+                            <polygon points="30,5 55,20 55,45 30,55 5,45 5,20" fill="none" stroke="var(--neon-blue)" stroke-width="2" />
+                            <text x="30" y="34" text-anchor="middle" fill="var(--neon-blue)" font-size="10" font-family="Orbitron">PX</text>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <h3 class="skill-name" style="color: var(--neon-blue);">PIXEL ART</h3>
+                        <div class="skill-level">
+                            <div class="level-bar"><div class="level-fill" data-width="94"></div></div>
+                            <span class="level-text">LVL 94</span>
+                        </div>
+                        <p class="skill-desc">Sprite creation, animation, tilesets</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">// QUEST LOG</span>
+                <h2 class="section-title">MY <span class="text-highlight">PROJECTS</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card featured" id="project1">
+                    <div class="project-image">
+                        <video class="project-media" src="video1.mp4" autoplay loop muted playsinline style="width: 100%; height: 100%; object-fit: cover;"></video>
+                        <div class="project-overlay">
+                            <span class="project-tag">FEATURED</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">NEON RAIDERS</h3>
+                        <p class="project-desc">Cyberpunk Action RPG with real-time combat and procedural worlds.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Unity</span>
+                            <span class="tech-tag">C#</span>
+                            <span class="tech-tag">Shader Graph</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" aria-label="Live demo">▶ PLAY</a>
+                            <a href="#" class="project-link" aria-label="Source code">⌨ CODE</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" id="project2">
+                    <div class="project-image">
+                        <img class="project-media" src="void_walker.png" alt="Void Walker Gameplay" style="width: 100%; height: 100%; object-fit: cover; filter: brightness(0.8);">
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">VOID WALKER</h3>
+                        <p class="project-desc">Interdimensional puzzle-platformer featuring reality-shifting mechanics.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Unreal</span>
+                            <span class="tech-tag">C++</span>
+                            <span class="tech-tag">Niagara</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">▶ PLAY</a>
+                            <a href="#" class="project-link">⌨ CODE</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" id="project3">
+                    <div class="project-image">
+                        <img class="project-media" src="pixel_quest.png" alt="Pixel Quest Gameplay" style="width: 100%; height: 100%; object-fit: cover; filter: brightness(0.8);">
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">PIXEL QUEST</h3>
+                        <p class="project-desc">Retro rogue-like adventure with procedurally generated dungeons.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Godot</span>
+                            <span class="tech-tag">GDScript</span>
+                            <span class="tech-tag">Aseprite</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">▶ PLAY</a>
+                            <a href="#" class="project-link">⌨ CODE</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" id="project4">
+                    <div class="project-image">
+                        <img class="project-media" src="summit_rush_demo_1777413682735.png" alt="Summit Rush Gameplay" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">SUMMIT RUSH</h3>
+                        <p class="project-desc">Fast-paced multiplayer racing on treacherous mountain trails.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Unity</span>
+                            <span class="tech-tag">Netcode</span>
+                            <span class="tech-tag">FMOD</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">▶ PLAY</a>
+                            <a href="#" class="project-link">⌨ CODE</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="section achievements" id="achievements">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">// TROPHY ROOM</span>
+                <h2 class="section-title">ACHIEV<span class="text-highlight">EMENTS</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="achievements-grid">
+                <div class="achievement-card unlocked" id="achieve1">
+                    <div class="achievement-icon trophy">🏆</div>
+                    <div class="achievement-info">
+                        <h3 class="achievement-title">GAME JAM WINNER</h3>
+                        <p class="achievement-desc">1st Place Global Game Jam 2025</p>
+                    </div>
+                    <div class="achievement-rarity legendary">LEGENDARY</div>
+                </div>
+                <div class="achievement-card unlocked" id="achieve2">
+                    <div class="achievement-icon medal">🥇</div>
+                    <div class="achievement-info">
+                        <h3 class="achievement-title">TOP RATED</h3>
+                        <p class="achievement-desc">4.9★ Average Rating on Itch.io</p>
+                    </div>
+                    <div class="achievement-rarity epic">EPIC</div>
+                </div>
+                <div class="achievement-card unlocked" id="achieve3">
+                    <div class="achievement-icon star">⭐</div>
+                    <div class="achievement-info">
+                        <h3 class="achievement-title">OPEN SOURCE HERO</h3>
+                        <p class="achievement-desc">500+ GitHub Stars on Game Tools</p>
+                    </div>
+                    <div class="achievement-rarity rare">RARE</div>
+                </div>
+                <div class="achievement-card unlocked" id="achieve4">
+                    <div class="achievement-icon fire">🔥</div>
+                    <div class="achievement-info">
+                        <h3 class="achievement-title">STREAK MASTER</h3>
+                        <p class="achievement-desc">365-Day Coding Streak on GitHub</p>
+                    </div>
+                    <div class="achievement-rarity epic">EPIC</div>
+                </div>
+                <div class="achievement-card unlocked" id="achieve5">
+                    <div class="achievement-icon rocket">🚀</div>
+                    <div class="achievement-info">
+                        <h3 class="achievement-title">LAUNCH SPECIALIST</h3>
+                        <p class="achievement-desc">Successfully launched 10+ games on Steam</p>
+                    </div>
+                    <div class="achievement-rarity legendary">LEGENDARY</div>
+                </div>
+                <div class="achievement-card unlocked" id="achieve6">
+                    <div class="achievement-icon people">👥</div>
+                    <div class="achievement-info">
+                        <h3 class="achievement-title">COMMUNITY BUILDER</h3>
+                        <p class="achievement-desc">10K+ Discord community members</p>
+                    </div>
+                    <div class="achievement-rarity rare">RARE</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">// JOIN PARTY</span>
+                <h2 class="section-title">GET IN <span class="text-highlight">TOUCH</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info-panel">
+                    <h3 class="contact-subtitle">LET'S CO-OP!</h3>
+                    <p class="contact-text">
+                        Ready to team up? Whether you need a game developer, creative coder, or just want to
+                        chat about game design — I'm always looking for new quests and allies.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <span class="contact-value">player.one@gamedev.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span class="contact-value">Planet Earth, Solar System</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">🎮</span>
+                            <span class="contact-value">Discord: PlayerOne#1337</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link" id="socialGithub" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                                <path
+                                    d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" id="socialTwitter" aria-label="Twitter/X">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" id="socialLinkedin" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" id="socialYoutube" aria-label="YouTube">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                                <path
+                                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="nameInput" class="form-label">PLAYER NAME</label>
+                        <input type="text" id="nameInput" class="form-input" placeholder="Enter your name..." required>
+                        <div class="input-glow"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="emailInput" class="form-label">EMAIL ADDRESS</label>
+                        <input type="email" id="emailInput" class="form-input" placeholder="your@email.com" required>
+                        <div class="input-glow"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subjectInput" class="form-label">QUEST TYPE</label>
+                        <select id="subjectInput" class="form-input form-select">
+                            <option value="" disabled selected>Select a quest...</option>
+                            <option value="game-dev">Game Development</option>
+                            <option value="web-dev">Web Development</option>
+                            <option value="collab">Collaboration</option>
+                            <option value="freelance">Freelance Work</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <div class="input-glow"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="messageInput" class="form-label">YOUR MESSAGE</label>
+                        <textarea id="messageInput" class="form-input form-textarea"
+                            placeholder="Describe your quest..." rows="5" required></textarea>
+                        <div class="input-glow"></div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                        <span class="btn-icon">🚀</span>
+                        <span>SEND MESSAGE</span>
+                        <span class="btn-shine"></span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="enemy-zone">
+            <div class="alien">👾</div>
+            <div class="alien">🤖</div>
+            <div class="alien">👽</div>
+            <div class="alien">👾</div>
+            <div class="alien">🤖</div>
+        </div>
+        <div class="footer-container">
+            <div class="footer-content">
+                <a href="#hero" class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>
+                    <span class="logo-text">PLAYER<span class="logo-highlight">_ONE</span></span>
+                    <span class="logo-bracket">/&gt;</span>
+                </a>
+                <p class="footer-text">© 2026 PLAYER_ONE. All rights reserved. Built with ☕ &amp; 🎮</p>
+                <p class="footer-credit">DESIGNED WITH <span class="heart-beat">❤</span> FOR GAMERS</p>
+            </div>
+            <div class="footer-xp-bar">
+                <div class="xp-fill"></div>
+                <span class="xp-text">XP: 99,999 / 100,000 — ALMOST MAX LEVEL!</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Audio Toggle (optional decoration) -->
+    <button class="audio-toggle" id="audioToggle" aria-label="Toggle ambient sound">
+        <span class="audio-icon">🔊</span>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
