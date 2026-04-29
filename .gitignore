@@ -1,0 +1,23 @@
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code
+.vscode/
+
+# Node (just in case)
+node_modules/
+npm-debug.log*
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
